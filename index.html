@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Small App Logic Lab Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Small App Logic Lab Pro</h1>
+  <h2 class="subtitle">Discover why small apps are powerful!</h2>
+
+  <div id="gameWindow"></div>
+
+  <div class="controls">
+    <input type="text" id="userInput" placeholder="Type something...">
+    <select id="taskSelect">
+      <option value="uppercase">Uppercase</option>
+      <option value="reverse">Reverse Text</option>
+      <option value="count">Word Count</option>
+      <option value="palindrome">Palindrome Check</option>
+    </select>
+    <button onclick="useBigApp()">Use Big App</button>
+    <button onclick="useSmallApp()">Use Small App</button>
+  </div>
+
+  <div id="progressContainer">
+    <div id="progressBar"></div>
+  </div>
+
+  <div id="status">Choose an app to complete the task.</div>
+  <div id="score">Score: 0</div>
+  <div id="badge">Badge: None</div>
+
+  <script src="game.js"></script>
+</body>
+</html>
